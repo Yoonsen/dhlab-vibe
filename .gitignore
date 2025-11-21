@@ -1,0 +1,86 @@
+# --- Python generelt ---
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.pch
+
+# --- Jupyter ---
+.ipynb_checkpoints/
+
+
+# Hvis du vil beholde notebooks i repoet, fjern linjen over
+
+# --- Virtuelle miljøer ---
+.venv/
+venv/
+env/
+ENV/
+*.env
+*.venv
+
+# --- uv ---
+uv.lock
+.uv/
+.python-version
+
+# --- Editor / OS ---
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# --- Streamlit cache ---
+.streamlit/
+logs/
+
+# --- Models / Large files (kan trackes eksplisitt om ønsket) ---
+*.bin
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+
+# --- HuggingFace cache ---
+~/.cache/huggingface/
+hf_cache/
+cache/
+transformers_cache/
+datasets/
+
+# --- Sensitive ting ---
+*.key
+*.pem
+*.crt
+*.token
+*.secret
+secrets.*
+.env.local
+
+# --- Build / dist ---
+build/
+dist/
+*.egg-info/
+
+# --- Lokale testfiler / rusk ---
+*.tmp
+*.log
+*.bak
+*.old
+tmp/
+scratch/
+untitled.txt
+
+# --- Mac-specific ---
+*.DS_Store
+
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
