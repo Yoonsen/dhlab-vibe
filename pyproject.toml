@@ -8,6 +8,7 @@ dependencies = [
     "accelerate>=1.11.0",
     "dhlab>=2.42.1",
     "jupyter>=1.1.1",
+    "mcp>=1.22.0",
     "openai>=2.8.1",
     "pandas>=2.3.3",
     "streamlit>=1.51.0",
