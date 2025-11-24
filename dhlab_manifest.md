@@ -35,7 +35,7 @@ skal det brukes et DEFAULT_CORPUS (definert i appen).
 ```python
 corpus = document_corpus(
     doctype="digibok",
-    author=["Jon Fosse", "Karl Ove Knausgård"],
+    author="Jon Fosse OR Karl Ove Knausgård",
     from_year=1980,
     to_year=2024,
     limit=100,
@@ -59,7 +59,7 @@ og forventer at `words` er en liste.
 
 **Abstrakte parametre**
 
-- `urns`: liste med URN-er.
+- `urn`: liste med URN-er.
 - `words`: liste med ett eller flere ord, f.eks. `["klima"]`.
 - `before`: antall ord før treffet.
 - `after`: antall ord etter treffet.
@@ -69,8 +69,8 @@ og forventer at `words` er en liste.
 
 ```python
 konk = word_concordance(
-    urns=urns,
-    words=["klima"],
+    urn=urns,
+    words="klima",
     before=12,
     after=12,
     limit=50,
@@ -143,7 +143,7 @@ freqs
 ```python
 corpus = document_corpus(
     doctype="digibok",
-    author=["Kjell Hallbing"],
+    author="Kjell Hallbing",
     from_year=1970,
     to_year=1990,
     limit=100,
@@ -152,7 +152,7 @@ urns = corpus["urn"].tolist()
 
 konk = word_concordance(
     urns=urns,
-    words=["revolver", "kuler"],
+    words="revolver OR kuler",
     before=12,
     after=12,
     limit=50,

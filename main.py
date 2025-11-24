@@ -13,6 +13,8 @@ from dhlab_api import (
 st.set_page_config(page_title="DH-lab vibe runner", layout="wide")
 
 st.title("DH-lab vibe runner")
+st.write("### Gi manifestet til copilot https://m365.cloud.microsoft/chat/ og be den om noe")
+st.write("""lag et korpus basert på agnar mykle og jens bjørneboe velg 5 bøker og finn frekvensene av ord som "kjærlighet" og "by" """)
 st.write(
     "LLM-en lager koden. Denne appen kjører den i et begrenset DH-lab-miljø."
 )
@@ -30,34 +32,9 @@ with st.expander("📜 Manifest (kopier dette inn i Copilot/ChatGPT først)"):
 
 st.markdown("---")
 
-st.subheader("Lim inn Python-koden fra chappien her")
+st.subheader("Lim inn Python-koden fra Copilot her")
 
-example_code = """\
-# Eksempel: korpus + frekvenser + konkordanser
-
-# 1) Bygg et korpus (tilpass forfattere/år)
-corpus = document_corpus(
-    doctype="digibok",
-    author="Jon Fosse",
-    from_year=1980,
-    to_year=2024,
-    limit=100,
-)
-urns = corpus["urn"].tolist()
-
-# 2) Frekvenser for noen ord
-freqs = get_word_frequencies(
-    urns=urns,
-    words=["klima", "miljø", "olje"],
-)
-
-# 3) Konkordanser for ett ord
-konk = word_concordance(
-    urn=urns,
-    words=["klima"],
-    limit=50,
-)
-"""
+example_code = """"""
 
 code = st.text_area(
     "Python-kode generert av LLM (kun dhlab_api + pandas):",
